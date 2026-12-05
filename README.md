@@ -230,15 +230,6 @@
 
 ---
 
-### 🧩 LeetCode & Problem Solving
-
-<div align="center">
-  <a href="https://leetcode.com/u/Sidhant_Singla/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/Sidhant_Singla?theme=dark&font=Fira%20Code" alt="Sidhant's LeetCode Profile" />
-  </a>
-</div>
-
----
 
 ### 📊 GitHub Activity & Analytics
 
